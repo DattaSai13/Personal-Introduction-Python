@@ -1,0 +1,8 @@
+# Beginner-level requirements
+Python 3.x
+Basic understanding of:
+- Variables
+- Input and Output
+- Strings
+- Running Python programs
+No external libraries required
