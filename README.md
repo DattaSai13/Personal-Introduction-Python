@@ -61,10 +61,10 @@ The program was tested with multiple inputs to ensure correctness.
 Input:
 🌟 Welcome to the Personal Introduction Program 🌟
 
-What is your name? Kiran
-How old are you? 20
-Which city are you from? karimnagar
-What is your favorite hobby? singing
+- What is your name? Kiran
+- How old are you? 20
+- Which city are you from? karimnagar
+- What is your favorite hobby? singing
 
 Expected Output:
 - Friendly welcome message with correct details
@@ -72,9 +72,9 @@ Expected Output:
 Output:
 -----------------------------------
 🎉 Hello Kiran! 🎉
-You are 20 years old and you live in karimnagar.
-You enjoy singing, which is awesome!
-We're happy to have you here. Have a great day! 😊
+ You are 20 years old and you live in karimnagar.
+ You enjoy singing, which is awesome!
+ We're happy to have you here. Have a great day! 😊
 -----------------------------------
 
 
